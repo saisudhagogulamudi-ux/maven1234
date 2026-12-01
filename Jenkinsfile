@@ -17,7 +17,7 @@ pipeline {
         stage('3. SonarQube Analysis') {
             steps {
                 // Replace sqa_your_generated_token_here with your SonarQube token
-                sh 'mvn sonar:sonar -Dsonar.host.url=http://localhost:9000 -Dsonar.token=sqa_9d4acfa8d8663975df37d49b464612efd5e802d3'
+                sh 'mvn sonar:sonar -Dsonar.host.url=http://localhost:9000 -Dsonar.token=sqa_12187d3b6125c0ff5000cb1f7bd4e6ad30fd0504'
             }
         }
         stage('4. Build Docker Image') {
